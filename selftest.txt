@@ -1,0 +1,11 @@
+OK classification / Régression logistique : Accuracy = 0.750
+OK classification / Arbre de décision : Accuracy = 0.725
+OK classification / Random Forest : Accuracy = 0.725
+OK classification / K plus proches voisins : Accuracy = 0.700
+OK classification / SVM : Accuracy = 0.700
+OK regression / Régression linéaire : R² = 0.790
+OK regression / Arbre de décision : R² = 0.705
+OK regression / Random Forest : R² = 0.723
+OK regression / K plus proches voisins : R² = 0.601
+OK regression / SVM (SVR) : R² = 0.634
+TOUT EST OK
